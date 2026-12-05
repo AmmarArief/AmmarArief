@@ -10,10 +10,10 @@
   </defs>
   <text x="25" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#D5E1C9">Languages</text>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="334.31" height="8" fill="#3178c6"><title>TypeScript 77.1%</title></rect>
-    <rect x="361.31" y="50" width="37.10" height="8" fill="#dea584"><title>Rust 8.6%</title></rect>
-    <rect x="400.41" y="50" width="32.62" height="8" fill="#F05138"><title>Swift 7.5%</title></rect>
-    <rect x="435.03" y="50" width="13.75" height="8" fill="#f1e05a"><title>JavaScript 3.2%</title></rect>
+    <rect x="25.00" y="50" width="334.30" height="8" fill="#3178c6"><title>TypeScript 77.1%</title></rect>
+    <rect x="361.30" y="50" width="37.10" height="8" fill="#dea584"><title>Rust 8.6%</title></rect>
+    <rect x="400.40" y="50" width="32.62" height="8" fill="#F05138"><title>Swift 7.5%</title></rect>
+    <rect x="435.02" y="50" width="13.76" height="8" fill="#f1e05a"><title>JavaScript 3.2%</title></rect>
     <rect x="450.78" y="50" width="8.14" height="8" fill="#89e051"><title>Shell 1.9%</title></rect>
     <rect x="460.92" y="50" width="2.11" height="8" fill="#41b883"><title>Vue 0.5%</title></rect>
     <rect x="465.03" y="50" width="1.72" height="8" fill="#3572A5"><title>Python 0.4%</title></rect>
