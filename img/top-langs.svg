@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Languages</title>
-  <desc id="card-desc">Top languages by code bytes: TypeScript 77.1%, Rust 8.6%, Swift 7.5%, JavaScript 3.2%, Shell 1.9%, Vue 0.5%, Python 0.4%, Go 0.3%</desc>
+  <desc id="card-desc">Top languages by code bytes: TypeScript 76.7%, Rust 8.5%, Swift 7.9%, JavaScript 3.2%, Shell 1.9%, Vue 0.5%, Python 0.4%, Go 0.3%</desc>
   <rect x="0" y="0" width="495" height="195" rx="6" fill="#0F1414"/>
   <defs>
     <clipPath id="bar-clip">
@@ -10,25 +10,25 @@
   </defs>
   <text x="25" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#D5E1C9">Languages</text>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="334.30" height="8" fill="#3178c6"><title>TypeScript 77.1%</title></rect>
-    <rect x="361.30" y="50" width="37.10" height="8" fill="#dea584"><title>Rust 8.6%</title></rect>
-    <rect x="400.40" y="50" width="32.62" height="8" fill="#F05138"><title>Swift 7.5%</title></rect>
-    <rect x="435.02" y="50" width="13.76" height="8" fill="#f1e05a"><title>JavaScript 3.2%</title></rect>
-    <rect x="450.78" y="50" width="8.14" height="8" fill="#89e051"><title>Shell 1.9%</title></rect>
-    <rect x="460.92" y="50" width="2.11" height="8" fill="#41b883"><title>Vue 0.5%</title></rect>
+    <rect x="25.00" y="50" width="332.86" height="8" fill="#3178c6"><title>TypeScript 76.7%</title></rect>
+    <rect x="359.86" y="50" width="36.94" height="8" fill="#dea584"><title>Rust 8.5%</title></rect>
+    <rect x="398.80" y="50" width="34.32" height="8" fill="#F05138"><title>Swift 7.9%</title></rect>
+    <rect x="435.12" y="50" width="13.70" height="8" fill="#f1e05a"><title>JavaScript 3.2%</title></rect>
+    <rect x="450.82" y="50" width="8.12" height="8" fill="#89e051"><title>Shell 1.9%</title></rect>
+    <rect x="460.94" y="50" width="2.10" height="8" fill="#41b883"><title>Vue 0.5%</title></rect>
     <rect x="465.03" y="50" width="1.72" height="8" fill="#3572A5"><title>Python 0.4%</title></rect>
     <rect x="468.75" y="50" width="1.25" height="8" fill="#00ADD8"><title>Go 0.3%</title></rect>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <circle cx="29" cy="88" r="4" fill="#3178c6"/>
     <text x="41" y="92" font-size="12" fill="#D5E1C9">TypeScript</text>
-    <text x="232" y="92" font-size="12" fill="#93A79C" text-anchor="end">77.1%</text>
+    <text x="232" y="92" font-size="12" fill="#93A79C" text-anchor="end">76.7%</text>
     <circle cx="263" cy="88" r="4" fill="#dea584"/>
     <text x="275" y="92" font-size="12" fill="#D5E1C9">Rust</text>
-    <text x="470" y="92" font-size="12" fill="#93A79C" text-anchor="end">8.6%</text>
+    <text x="470" y="92" font-size="12" fill="#93A79C" text-anchor="end">8.5%</text>
     <circle cx="29" cy="112" r="4" fill="#F05138"/>
     <text x="41" y="116" font-size="12" fill="#D5E1C9">Swift</text>
-    <text x="232" y="116" font-size="12" fill="#93A79C" text-anchor="end">7.5%</text>
+    <text x="232" y="116" font-size="12" fill="#93A79C" text-anchor="end">7.9%</text>
     <circle cx="263" cy="112" r="4" fill="#f1e05a"/>
     <text x="275" y="116" font-size="12" fill="#D5E1C9">JavaScript</text>
     <text x="470" y="116" font-size="12" fill="#93A79C" text-anchor="end">3.2%</text>
